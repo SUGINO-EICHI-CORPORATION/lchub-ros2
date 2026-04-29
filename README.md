@@ -148,3 +148,6 @@ ros2 service call /write_single_register lchub_ros/srv/WriteSingleRegister "{add
 ```bash
 ros2 service call /write_multiple_registers lchub_ros/srv/WriteMultipleRegisters "{address: 4608, values: [1, 2, 3]}"
 ```
+
+## Acknowledgements / 謝辞
+本ROS 2ドライバの開発にあたり、愛知工業大学教授香川高弘先生に多大なご協力をいただきました。ここに感謝申し上げます。
