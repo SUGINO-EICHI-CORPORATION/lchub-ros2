@@ -1,0 +1,23 @@
+# SCM syntax highlighting & preventing 3-way merges
+pixi.lock merge=binary linguist-language=YAML linguist-generated=true -diff
+
+# Default: treat text files as text and normalize line endings in Git.
+* text=auto
+
+# Linux/ROS2 execution-sensitive files must stay LF.
+*.sh text eol=lf
+*.bash text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.cmake text eol=lf
+CMakeLists.txt text eol=lf
+*.xml text eol=lf
+*.launch text eol=lf
+*.msg text eol=lf
+*.srv text eol=lf
+
+# Keep Windows batch files CRLF for compatibility with cmd.exe tooling.
+*.bat text eol=crlf
+*.cmd text eol=crlf

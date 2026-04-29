@@ -1,0 +1,6 @@
+uint16 address
+uint16 value
+---
+bool ok
+string error
+uint16 echoed_value

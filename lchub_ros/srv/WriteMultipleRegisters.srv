@@ -1,0 +1,6 @@
+uint16 address
+uint16[] values
+---
+bool ok
+string error
+uint16 written_count

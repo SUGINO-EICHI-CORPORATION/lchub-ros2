@@ -1,0 +1,9 @@
+builtin_interfaces/Time stamp
+uint8 error_code
+uint16 count
+bool trigger
+float32[4] force_raw
+float32[4] force
+float32 force_z_raw
+float32 force_z
+bool crc_ok

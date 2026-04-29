@@ -1,0 +1,10 @@
+lchub_bridge:
+  ros__parameters:
+    slave_id: 1
+    stream_topic: stream
+    stream_enabled: true
+    stream_poll_period_sec: 0.001
+    read_timeout_sec: 0.01
+    modbus_timeout_sec: 0.5
+    allowed_read_ranges: []
+    allowed_write_ranges: []
